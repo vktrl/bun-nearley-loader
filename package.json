@@ -1,6 +1,6 @@
 {
-	"name": "bun-nearly-loader",
-	"version": "1.0.0",
+	"name": "bun-nearley-loader",
+	"version": "1.0.1",
 	"description": "A Bun plugin for loading Nearley grammar files",
 	"homepage": "https://github.com/vktrl/bun-nearley-loader",
 	"module": "src/index.ts",
@@ -10,10 +10,10 @@
 	"author": "vktrl",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/vktrl/bun-nearley-loader.git"
+		"url": "git+https://github.com/vktrl/bun-nearley-loader.git"
 	},
 	"files": [
-		"src/nearley.d.ts",
+		"src/types.d.ts",
 		"src/index.ts",
 		"package.json",
 		"README.md"
