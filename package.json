@@ -1,0 +1,41 @@
+{
+	"name": "bun-nearly-loader",
+	"version": "1.0.0",
+	"description": "A Bun plugin for loading Nearley grammar files",
+	"homepage": "https://github.com/vktrl/bun-nearley-loader",
+	"module": "src/index.ts",
+	"types": "src/types.d.ts",
+	"type": "module",
+	"license": "MIT",
+	"author": "vktrl",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/vktrl/bun-nearley-loader.git"
+	},
+	"files": [
+		"src/nearley.d.ts",
+		"src/index.ts",
+		"package.json",
+		"README.md"
+	],
+	"keywords": [
+		"bun",
+		"plugin",
+		"nearley",
+		"grammar",
+		"loader"
+	],
+	"dependencies": {
+		"nearley": "^2.20.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.4",
+		"@types/bun": "^1.3.14",
+		"@types/nearley": "^2.11.5",
+		"lefthook": "^2.1.10"
+	},
+	"peerDependencies": {
+		"typescript": "^7.0.2",
+		"nearley": "^2.20.1"
+	}
+}
